@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #0b1d3a, #1b3b6f, #0a2a5e);
+    min-height: 100vh;
+    color: white;
+}
+
+table {
+    margin: 20px auto;
+    width: 60%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th, td {
+    padding: 10px;
+}
+
+th {
+    background-color: #3781e1;
+    color: black;
+}
+
+td {
+    background-color: #b1badd;
+    color: black;
+}
