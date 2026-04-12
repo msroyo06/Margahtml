@@ -4,50 +4,75 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Personal Profile Page</title>
-    
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="CSS.css">
 </head>
+
 <body>
 
-<h1>Hi Guys, I'm Marga!</h1>
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
 
-<a href="https://www.instagram.com/itz_marg4/" target="_blank">
-    <img src="marisol.jpg" alt="sunflower">
-</a>
+<section id="home">
+    <h1>Welcome to my Webpage Guys!</h1>
 
-<h2>Welcome to my webpage guys!</h2>
+    <a href="https://www.instagram.com/itz_marg4/" target="_blank">
+        <img src="marisol.jpg" alt="Profile Picture">
+    </a>
+</section>
 
-<p>Lagay nyo nalang name nyo kahit wala akong pake</p>
+<section id="about">
+    <h2>About me:</h2>
+    <p>Hello! My name is Margaux Royo. I am 19 years old. One thing about me<br> is I love writing, playing instrument and photography. My Motto in life?<br> <b>"Nasa Dios ang awa, nasa akin ang mwa mwa"</b></p>
+</section>
 
-<form>
-  <label for="fname">First name:</label><br>
-  <input type="text" id="fname" name="fname"><br>
+<section id="skills">
+    <h2>My Skills</h2>
 
-  <label for="lname">Last name:</label><br>
-  <input type="text" id="lname" name="lname"><br><br>
+    <table>
+        <tr>
+            <th>Skill</th>
+            <th>Level</th>
+        </tr>
 
-  <input type="submit" value="Submit">
-</form>
+        <tr>
+            <td>HTML</td>
+            <td>Beginner</td>
+        </tr>
 
-<br><br>
+        <tr>
+            <td>CSS</td>
+            <td>Beginner</td>
+        </tr>
 
-<table>
-  <tr>
-    <th>Things I love</th>
-    <th>Food I want</th>
-    <th>Vehicle I want to ride</th>
-  </tr>
-  <tr>
-    <td>Sleeping</td>
-    <td>Adobo</td>
-    <td>Motorcycle</td>
-  </tr>
-  <tr>
-    <td>Pink stationery</td>
-    <td>Chocolate</td>
-    <td>Car</td>
-  </tr>
-</table>
+        <tr>
+            <td>Python</td>
+            <td>Beginner</td>
+        </tr>
+    </table>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form>
+        <label>Name:</label><br>
+        <input type="text" name="name" required minlength="3"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Message:</label><br>
+        <textarea name="message" rows="4" required></textarea><br><br>
+
+        <input type="submit" value="Send">
+    </form>
+</section>
 
 </body>
 </html>
